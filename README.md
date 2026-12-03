@@ -1,5 +1,9 @@
 # Thursday 3 December 2026 in one picture
 
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/kumahamanehweh/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/kumahamanehweh/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
 A dense one-page newspaper that sums up Thursday 3 December 2026 in a
 single image: 46 dated stories across 7 regions — Russian drones hitting
 Kyiv's National Opera, Kim Jong Un wrapping up his first state visit to
